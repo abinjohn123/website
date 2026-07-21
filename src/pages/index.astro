@@ -1,27 +1,18 @@
 ---
 import '@/styles/global.css';
+import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
 import Hero from '@/components/home/hero/Hero.astro';
 import Work from '@/components/home/work/Work.astro';
 import Projects from '@/components/home/projects/Projects.astro';
 ---
 
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="icon" href="/favicon.ico" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="generator" content={Astro.generator} />
-    <title>Abin John</title>
-  </head>
-  <body>
-    <Container class="flex flex-col gap-4 text-sm">
-      <Hero />
-      <hr class="h-px border-olive-700 border-dashed my-4" />
-      <Projects />
-      <hr class="h-px border-olive-700 border-dashed my-4" />
-      <Work />
-    </Container>
-  </body>
-</html>
+<BaseLayout title="Abin John">
+  <Container class="flex flex-col gap-4 text-sm">
+    <Hero />
+    <hr class="h-px border-olive-700 border-dashed my-4" />
+    <Projects />
+    <hr class="h-px border-olive-700 border-dashed my-4" />
+    <Work />
+  </Container>
+</BaseLayout>
