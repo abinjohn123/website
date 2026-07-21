@@ -1,0 +1,31 @@
+---
+import Company from '../work/Company.astro';
+---
+
+<section class="flex flex-col gap-4">
+  <h3 class="font-serif text-xl text-muted">projects.</h3>
+
+  <ul class="space-y-6">
+    <Company
+      title="Conduktor"
+      url="https://chromewebstore.google.com/detail/conduktor-command-palette/ppemfnloahkomglmckngiioogeibdbdh"
+      imageSrc={'https://www.google.com/s2/favicons?domain=conduktor.abinjohn.in&sz=24'}
+    >
+      With its cmdk-style command palette, Conduktor lets you get tab & browser
+      actions done entirely from your keyboard. Launch it with a shortcut, type
+      what you want, and control your browser from one place without using the
+      mouse or trackpad.
+    </Company>
+
+    <Company
+      title="Sidesy"
+      url="https://chromewebstore.google.com/detail/sidesy-your-comments-side/mlceikceecooilkgiikkopipedhjjech"
+      imageSrc={'https://abinjohn123.github.io/sidesy-landing/favicon.png'}
+    >
+      A chrome extension that brings YouTube comments to the side of the video
+      to let viewers scroll through the comments without scrolling past it.
+      Built it to scratch my itch, but is currently being used my more than 4000
+      people across the world.
+    </Company>
+  </ul>
+</section>
