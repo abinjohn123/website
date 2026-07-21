@@ -1,54 +1,37 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=Inter:opsz,wght@14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,100..900&family=Geist+Mono:wght@100..900&family=Geist:opsz,wght@14..32,100..900&display=swap');
 @import 'tailwindcss';
 
 @theme {
-  --font-sans: Inter, ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Geist', ui-sans-serif, system-ui, sans-serif;
   --font-serif: Fraunces, Georgia, ui-serif, serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
 
-  --color-background: #fbfaf4;
-  --color-foreground: #171717;
-  --color-muted: #f3f1e8;
-  --color-muted-foreground: #8f8b82;
-  --color-card: #fffdfa;
-  --color-card-foreground: #171717;
-  --color-border: #ebe8df;
-  --color-ring: #2d62ff;
-
-  --radius-sm: 0.25rem;
-  --radius-md: 0.375rem;
-  --radius-lg: 0.5rem;
-
-  --spacing-page: 2rem;
-  --spacing-section: 4rem;
-
-  --shadow-soft:
-    0 2px 4px -2px rgb(0 0 0 / 10%), 0 4px 6px -1px rgb(0 0 0 / 10%);
+  --color-background: #1d1d16;
+  --color-primary: #f4f4f0;
+  --color-muted: #abab9c;
 }
 
 @layer base {
-  * {
-    @apply border-border;
-  }
-
   html {
-    @apply bg-background font-sans text-foreground;
+    @apply bg-background font-sans text-primary;
+    color-scheme: dark;
     text-rendering: optimizeLegibility;
   }
 
   body {
-    @apply min-h-screen bg-background text-foreground antialiased;
+    @apply min-h-screen bg-background text-primary antialiased;
     font-size: 1rem;
     line-height: 1.5;
   }
 
   :where(a, button, input, textarea, select):focus-visible {
-    @apply outline-2 outline-offset-2 outline-ring;
+    @apply outline-2 outline-offset-2 outline-muted;
   }
 
   h1,
   h2,
   h3 {
-    @apply font-serif font-light text-foreground;
+    @apply font-serif font-light;
     letter-spacing: 0;
   }
 
@@ -68,14 +51,17 @@
   p,
   a {
     @apply font-sans;
-    letter-spacing: 0;
   }
 
   p {
-    @apply leading-7;
+    @apply leading-6;
   }
 
   a {
-    @apply text-muted-foreground underline decoration-dashed underline-offset-4 transition-colors hover:text-foreground;
+    @apply text-muted underline decoration-dashed underline-offset-4 transition-colors hover:text-primary;
+  }
+
+  ::selection {
+    @apply bg-primary text-background;
   }
 }
