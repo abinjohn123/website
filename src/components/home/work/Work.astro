@@ -1,0 +1,36 @@
+---
+import Company from './Company.astro';
+import last9 from './last9_32x32.png';
+import dukaan from './dukaan_32x32.png';
+import hophead from './hophead_32x32.png';
+import pwc from './pwc.png';
+---
+
+<section class="flex flex-col gap-4">
+  <span class="font-serif text-xl">work.</span>
+
+  <ul class="space-y-6">
+    <Company title="Last9" url="https://last9.io" imageSrc={last9}>
+      Got first-hand experience designing software for scale and handling huge
+      client-side data sets. Built v0 of the Logs & Traces interfaces, then
+      iterated them into production-grade observability workflows.
+    </Company>
+
+    <Company title="Dukaan" url="https://mydukaan.io" imageSrc={dukaan}>
+      Intern → Full timer → Part of the controversial layoffs :) Worked on the
+      seller-side dashboard with focus on payment integrations and enterprise
+      plugins.
+    </Company>
+
+    <Company title="Hophead" imageSrc={hophead}>
+      A podcasting agency that I started with two of my best friends. We
+      eventually shut it down after a few years when we realised we were
+      effectively still freelancing under a brand name.
+    </Company>
+
+    <Company title="PwC" url="https://pwc.com" imageSrc={pwc}>
+      Brief stint in the IaM space. Quickly realized it’s not a good fit for me
+      and left to go all in on my podcasting business.
+    </Company>
+  </ul>
+</section>
