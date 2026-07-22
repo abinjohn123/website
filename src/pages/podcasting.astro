@@ -1,11 +1,41 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Container from '@/components/ui/Container.astro';
+import Testimonials from '@/components/podcasting/Testimonials.astro';
 ---
 
 <BaseLayout title="Podcasting">
-  <Container class="flex flex-col gap-4 text-sm">
-    <h1 class="text-7xl">podcasting.</h1>
-    <p></p>
+  <script slot="head" async src="https://tally.so/widgets/embed.js"></script>
+  <Container class="space-y-8">
+    <section class="flex flex-col gap-4 text-sm">
+      <h1 class="text-7xl mb-4">podcasting.</h1>
+      <p>
+        I partner with creators and brands to turn raw recordings into polished,
+        thoughtful content that feels consistent, engaging, and distinctly
+        theirs.
+      </p>
+      <p>
+        Whether you need support with editing, short-form clips, or the wider
+        publishing workflow, I can step in as a reliable production partner and
+        handle the details with care.
+      </p>
+      <button
+        data-tally-open="MeQJop"
+        class="border px-2.5 py-2 font-semibold w-fit rounded-md cursor-pointer bg-green-800 border-green-700 border-b-green-500 border-t-green-900"
+        >Get in touch</button
+      >
+    </section>
+
+    <Testimonials />
+
+    <section class="text-sm mt-12 mb-4">
+      <p class="text-center">
+        Intersted in working together? <button
+          data-tally-open="MeQJop"
+          class="font-semibold underline underline-offset-2 text-green-700 cursor-pointer"
+          >Get in touch</button
+        >
+      </p>
+    </section>
   </Container>
 </BaseLayout>

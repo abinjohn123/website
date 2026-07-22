@@ -1,0 +1,24 @@
+---
+import testimonials from '@/data/testimonials.json';
+import TestimonialCard from './TestimonialCard.astro';
+
+const leftColumnTestimonials = testimonials.filter((_, i) => i % 2 === 0);
+const rightColumnTestimonials = testimonials.filter((_, i) => i % 2 === 1);
+---
+
+<section class="flex flex-col gap-4">
+  <h3 class="font-serif text-xl text-muted">testimonials.</h3>
+
+  <div class="flex flex-col sm:flex-row space-y-6 sm:space-x-6">
+    <div id="masonry-left" class="space-y-6">
+      {leftColumnTestimonials.map((t, i) => <TestimonialCard {...t} idx={i} />)}
+    </div>
+    <div id="masonry-right" class="space-y-6">
+      {
+        rightColumnTestimonials.map((t, i) => (
+          <TestimonialCard {...t} idx={rightColumnTestimonials.length - i} />
+        ))
+      }
+    </div>
+  </div>
+</section>
