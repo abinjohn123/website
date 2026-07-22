@@ -1,22 +1,27 @@
 ---
 import Company from './Company.astro';
-import last9 from './last9_32x32.png';
-import dukaan from './dukaan_32x32.png';
 import hophead from './hophead_32x32.png';
-import pwc from './pwc.png';
 ---
 
 <section class="flex flex-col gap-4">
   <h3 class="font-serif text-xl text-muted">work.</h3>
 
   <ul class="space-y-6">
-    <Company title="Last9" url="https://last9.io" imageSrc={last9}>
-      Got first-hand experience designing software for scale and handling huge
+    <Company
+      title="Last9"
+      url="https://last9.io"
+      imageSrc={'https://last9.io/white-favicon.png'}
+    >
+      Got first-hand experience building UI for scale and handling huge
       client-side data sets. Built v0 of the Logs & Traces interfaces, then
       iterated them into production-grade observability workflows.
     </Company>
 
-    <Company title="Dukaan" url="https://mydukaan.io" imageSrc={dukaan}>
+    <Company
+      title="Dukaan"
+      url="https://mydukaan.io"
+      imageSrc={'https://www.google.com/s2/favicons?domain=mydukaan.io&sz=24'}
+    >
       Intern → Full timer → Part of the controversial layoffs :) Worked on the
       seller-side dashboard with focus on payment integrations and enterprise
       plugins.
@@ -28,9 +33,14 @@ import pwc from './pwc.png';
       effectively still freelancing under a brand name.
     </Company>
 
-    <Company title="PwC" url="https://pwc.com" imageSrc={pwc}>
-      Brief stint in the IaM space. Quickly realized it’s not a good fit for me
-      and left to go all in on my podcasting business.
+    <Company
+      title="PwC"
+      url="https://pwc.com"
+      imageSrc={'https://www.google.com/s2/favicons?domain=pwc.com&sz=24'}
+    >
+      Brief stint in the Identity and Access Management space. Quickly realized
+      it’s not a good fit for me and left to go all in on my podcasting
+      business.
     </Company>
   </ul>
 </section>
