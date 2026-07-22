@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageTitle from '@/layouts/PageTitle.astro';
 import Container from '@/components/ui/Container.astro';
 import Testimonials from '@/components/podcasting/Testimonials.astro';
 ---
@@ -8,7 +9,8 @@ import Testimonials from '@/components/podcasting/Testimonials.astro';
   <script slot="head" async src="https://tally.so/widgets/embed.js"></script>
   <Container class="space-y-8">
     <section class="flex flex-col gap-4 text-sm">
-      <h1 class="text-7xl mb-4">podcasting.</h1>
+      <PageTitle title="podcasting." />
+
       <p>
         I partner with creators and brands to turn raw recordings into polished,
         thoughtful content that feels consistent, engaging, and distinctly

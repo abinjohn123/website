@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageTitle from '@/layouts/PageTitle.astro';
+
 import Container from '@/components/ui/Container.astro';
 import WritingCard from '@/components/writing/WritingCard.astro';
 import { externalWriting } from '@/data/external-writing';
@@ -22,7 +24,8 @@ const writing = externalWriting
 >
   <Container class="space-y-8 text-sm">
     <header class="flex flex-col gap-4">
-      <h1 class="text-7xl mb-4">writing.</h1>
+      <PageTitle title="writing." />
+
       <p>
         These pieces live on Hashnode which used to be my blogging platform for
         a few years. I've been meaning to write more than just tech articles but
