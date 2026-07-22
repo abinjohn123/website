@@ -1,0 +1,44 @@
+---
+type Social = {
+  name: string;
+  profile: string;
+};
+
+const socials: Social[] = [
+  {
+    name: 'X',
+    profile: 'https://x.com/abin_john98',
+    domain: 'x.com',
+  },
+  {
+    name: 'GitHub',
+    profile: 'https://github.com/abinjohn123',
+    domain: 'github.com',
+  },
+  {
+    name: 'Peerlist',
+    profile: 'https://peerlist.io/abinjohn',
+    domain: 'peerlist.io',
+  },
+  {
+    name: 'LinkedIn',
+    profile: 'https://www.linkedin.com/in/abinjohn98/',
+    domain: 'linkedin.com',
+  },
+];
+---
+
+<div class="flex gap-2.5">
+  {
+    socials.map((s) => (
+      <a href={s.profile} target="_blank">
+        <img
+          src={`https://www.google.com/s2/favicons?domain=${s.domain}&sz=24`}
+          alt={s.title}
+          height="20"
+          width="20"
+        />
+      </a>
+    ))
+  }
+</div>
