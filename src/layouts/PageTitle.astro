@@ -1,8 +1,8 @@
 ---
-const { title, class: className } = Astro.props;
+const { title, class: className, showNav = true } = Astro.props;
 ---
 
-<span class="flex items-center -ml-2">
+<span class="flex items-center -ml-1 sm:-ml-2">
   <slot name="head">
     <link
       rel="stylesheet"
@@ -10,7 +10,15 @@ const { title, class: className } = Astro.props;
       href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/thin/style.css"
     />
   </slot>
-  <a class="no-underline" href="/"><i class="ph-thin ph-house text-6xl"></i></a>
-  <span class="text-7xl font-thin mr-1 text-muted">/</span>
-  <h1 class:list={['text-7xl mb-4', className]}>{title}</h1>
+  {
+    showNav && (
+      <>
+        <a class="no-underline" href="/">
+          <i class="ph-thin ph-house text-4xl sm:text-6xl" />
+        </a>
+        <span class="text-5xl sm:text-7xl font-thin mr-1 text-muted">/</span>
+      </>
+    )
+  }
+  <h1 class:list={['text-5xl sm:text-7xl mb-4', className]}>{title}</h1>
 </span>
