@@ -23,7 +23,7 @@ export const externalWriting = [
     pubDate: '2023-02-12',
     url: 'https://abinjohn.hashnode.dev/javascript-spread-rest',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1676203590717/d3b4a4c9-7010-4885-af90-efead8a0fb30.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1676203590717/d3b4a4c9-7010-4885-af90-efead8a0fb30.png',
   },
   {
     title: 'Array & Object Destructuring in JavaScript',
@@ -32,7 +32,7 @@ export const externalWriting = [
     pubDate: '2023-02-08',
     url: 'https://abinjohn.hashnode.dev/destructruing-javascript',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1675876677097/936f5c68-eb3a-4c6f-b680-0960a40440bc.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1675876677097/936f5c68-eb3a-4c6f-b680-0960a40440bc.png',
   },
   {
     title: 'Three Reasons Why JavaScript forEach is Special',
@@ -41,7 +41,7 @@ export const externalWriting = [
     pubDate: '2023-01-29',
     url: 'https://abinjohn.hashnode.dev/javascript-foreach',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1674962301806/843f493c-112e-4a97-89cb-cea81ac4492f.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1674962301806/843f493c-112e-4a97-89cb-cea81ac4492f.png',
   },
   {
     title: 'Object Mutability in JavaScript',
@@ -50,7 +50,7 @@ export const externalWriting = [
     pubDate: '2023-01-23',
     url: 'https://abinjohn.hashnode.dev/object-mutability',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1676278747012/e779e26f-1b99-4441-9c39-0e01d3c827cc.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1676278747012/e779e26f-1b99-4441-9c39-0e01d3c827cc.png',
   },
   {
     title: 'Building the Same App: Vanilla JS vs React',
@@ -59,7 +59,7 @@ export const externalWriting = [
     pubDate: '2023-01-16',
     url: 'https://abinjohn.hashnode.dev/vanilla-vs-react',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1673846093284/492524e5-56b8-48db-88af-ce1ac88222b7.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1673846093284/492524e5-56b8-48db-88af-ce1ac88222b7.png',
   },
   {
     title: 'JavaScript Modules - How to Import & Export Code',
@@ -67,7 +67,7 @@ export const externalWriting = [
     pubDate: '2023-01-07',
     url: 'https://abinjohn.hashnode.dev/javascript-es6-modules',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1673082077967/0cfcee68-01d0-45e4-b639-2518c48bd727.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1673082077967/0cfcee68-01d0-45e4-b639-2518c48bd727.png',
   },
   {
     title: 'Variable Scope in JavaScript',
@@ -76,7 +76,7 @@ export const externalWriting = [
     pubDate: '2022-12-31',
     url: 'https://abinjohn.hashnode.dev/variable-scope',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1672453357662/333cb17f-fb62-4d67-ae8a-bb6ce270de6e.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1672453357662/333cb17f-fb62-4d67-ae8a-bb6ce270de6e.png',
   },
   {
     title: '2022 Wrapped As A Web Development Beginner | Dev Retro 2022',
@@ -85,7 +85,7 @@ export const externalWriting = [
     pubDate: '2022-12-20',
     url: 'https://abinjohn.hashnode.dev/2022-wrapped',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1671552551313/YpruU01An.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1671552551313/YpruU01An.png',
   },
   {
     title: 'Why Do We Need Version Control?',
@@ -94,7 +94,7 @@ export const externalWriting = [
     pubDate: '2022-12-10',
     url: 'https://abinjohn.hashnode.dev/why-do-we-need-version-control',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1670559552495/R8LRBhZFg.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1670559552495/R8LRBhZFg.png',
   },
   {
     title: 'You Should Use Parallel Promises',
@@ -103,7 +103,7 @@ export const externalWriting = [
     pubDate: '2022-12-03',
     url: 'https://abinjohn.hashnode.dev/parallel-promises',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1669903402749/VOW6Vuavo.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1669903402749/VOW6Vuavo.png',
   },
   {
     title: 'VSCode Shortcuts For Web-Devs',
@@ -111,7 +111,7 @@ export const externalWriting = [
     pubDate: '2022-11-28',
     url: 'https://abinjohn.hashnode.dev/vscode-shortcuts-for-web-devs',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1669616567250/qBJOvPm7F.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1669616567250/qBJOvPm7F.png',
   },
   {
     title: 'Understanding JavaScript Promise',
@@ -120,7 +120,7 @@ export const externalWriting = [
     pubDate: '2022-11-21',
     url: 'https://abinjohn.hashnode.dev/javascript-promise',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1669040672546/0itRbElIW.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1669040672546/0itRbElIW.png',
   },
   {
     title: 'Two Smooth-Scrolling Techniques',
@@ -128,7 +128,7 @@ export const externalWriting = [
     pubDate: '2022-11-13',
     url: 'https://abinjohn.hashnode.dev/smooth-scrolling',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1668349032629/-ab4ECYOE.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1668349032629/-ab4ECYOE.png',
   },
   {
     title: 'My First Hacktoberfest Experience',
@@ -137,7 +137,7 @@ export const externalWriting = [
     pubDate: '2022-11-06',
     url: 'https://abinjohn.hashnode.dev/hacktoberfest-learnings',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1667758453169/01AuXBMb5.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1667758453169/01AuXBMb5.png',
   },
   {
     title: 'Date & Number Formatting Has Never Been Easier',
@@ -146,7 +146,7 @@ export const externalWriting = [
     pubDate: '2022-10-29',
     url: 'https://abinjohn.hashnode.dev/intl-api',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1670498831037/W086lwL-L.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1670498831037/W086lwL-L.png',
   },
   {
     title: 'Event Delegation in JS',
@@ -155,7 +155,7 @@ export const externalWriting = [
     pubDate: '2022-10-22',
     url: 'https://abinjohn.hashnode.dev/event-delegation-in-js',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1666418628106/--tgeuftv.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1666418628106/--tgeuftv.png',
   },
   {
     title: 'Three For Loops in JS',
@@ -164,7 +164,7 @@ export const externalWriting = [
     pubDate: '2022-10-16',
     url: 'https://abinjohn.hashnode.dev/three-for-loops',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1665901292089/htrHNCJXd.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1665901292089/htrHNCJXd.png',
   },
   {
     title: 'Event Propagation in JavaScript',
@@ -173,7 +173,7 @@ export const externalWriting = [
     pubDate: '2022-10-09',
     url: 'https://abinjohn.hashnode.dev/js-event-propagation',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1665301931286/ebAl4A7Ov.jpg'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1665301931286/ebAl4A7Ov.jpg',
   },
   {
     title: 'Fix Mixed Content Errors For HTTP API Calls',
@@ -182,6 +182,6 @@ export const externalWriting = [
     pubDate: '2022-09-24',
     url: 'https://abinjohn.hashnode.dev/mixed-content-netlify',
     image:
-      'https://cdn.hashnode.com/res/hashnode/image/upload/v1663993018362/HLDyBOaz3.png'
+      'https://cdn.hashnode.com/res/hashnode/image/upload/v1663993018362/HLDyBOaz3.png',
   },
 ] satisfies readonly ExternalWriting[];
