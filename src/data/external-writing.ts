@@ -180,7 +180,7 @@ export const externalWriting = [
     description:
       'A Netlify proxy workaround for HTTP API calls blocked by browser mixed content rules.',
     pubDate: '2022-09-24',
-    url: 'https://abinjohn.in/mixed-content-netlify',
+    url: 'https://abinjohn.hashnode.dev/mixed-content-netlify',
     image:
       'https://cdn.hashnode.com/res/hashnode/image/upload/v1663993018362/HLDyBOaz3.png'
   },
