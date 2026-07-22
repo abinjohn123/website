@@ -1,0 +1,67 @@
+---
+type Props = {
+  title: string;
+  description: string;
+  pubDate: string | Date;
+  url: string;
+  image?: string;
+  imageAlt?: string;
+  external?: boolean;
+};
+
+const {
+  title,
+  description,
+  pubDate,
+  url,
+  image,
+  imageAlt,
+  external = false,
+} = Astro.props;
+
+const formattedDate = new Intl.DateTimeFormat('en', {
+  month: 'short',
+  day: 'numeric',
+  year: 'numeric',
+}).format(new Date(pubDate));
+---
+
+<li>
+  <a
+    href={url}
+    target={external ? '_blank' : undefined}
+    rel={external ? 'noreferrer' : undefined}
+    class="group no-underline grid grid-cols-1 relative p-4 transition gap-4"
+  >
+    <div
+      class="invisible absolute scale-80 z-0 group-hover:visible transition opacity-25 group-hover:scale-101 group-hover:opacity-100 rounded-lg h-full w-full bg-olive-800 ease-out duration-300"
+    >
+    </div>
+    {
+      image && (
+        <img
+          src={image}
+          alt={imageAlt ?? ''}
+          loading="lazy"
+          class="z-10 aspect-video w-full rounded-sm border border-primary/10 object-cover"
+        />
+      )
+    }
+    <div class="z-10 flex flex-col gap-2">
+      <div class="flex justify-between items-center gap-4">
+        <h2
+          class="font-sans text-lg truncate font-semibold leading-snug text-primary"
+        >
+          {title}
+        </h2>
+
+        <time
+          datetime={new Date(pubDate).toISOString()}
+          class="shrink-0 text-muted">{formattedDate}</time
+        >
+      </div>
+
+      <p class="text-sm line-clamp-2 leading-6 text-muted">{description}</p>
+    </div>
+  </a>
+</li>

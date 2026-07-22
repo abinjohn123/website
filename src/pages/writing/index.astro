@@ -1,0 +1,51 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import WritingCard from '@/components/writing/WritingCard.astro';
+import { externalWriting } from '@/data/external-writing';
+
+const writing = externalWriting
+  .map((entry) => ({
+    ...entry,
+    imageAlt: entry.title,
+    external: true,
+  }))
+  .sort(
+    (a, b) => new Date(b.pubDate).valueOf() - new Date(a.pubDate).valueOf(),
+  );
+---
+
+<BaseLayout
+  title="Writing | Abin John"
+  description="Blog posts by Abin John"
+  canonicalUrl="https://abinjohn.in/writing"
+>
+  <Container class="space-y-8 text-sm">
+    <header class="flex flex-col gap-4">
+      <h1 class="text-7xl mb-4">writing.</h1>
+      <p>
+        These pieces live on Hashnode which used to be my blogging platform for
+        a few years. I've been meaning to write more than just tech articles but
+        Hashnode didn't sit well with me for that. Hence, this website.
+      </p>
+    </header>
+
+    <ul class="space-y-8">
+      {
+        writing.map((entry) => (
+          <WritingCard
+            title={entry.title}
+            description={entry.description}
+            pubDate={entry.pubDate}
+            url={entry.url}
+            image={entry.image}
+            imageAlt={entry.imageAlt}
+            source={entry.source}
+            tags={entry.tags}
+            external={entry.external}
+          />
+        ))
+      }
+    </ul>
+  </Container>
+</BaseLayout>
