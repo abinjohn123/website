@@ -3,13 +3,6 @@ const { title, class: className, showNav = true } = Astro.props;
 ---
 
 <span class="flex items-center -ml-1 sm:-ml-2">
-  <slot name="head">
-    <link
-      rel="stylesheet"
-      type="text/css"
-      href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/thin/style.css"
-    />
-  </slot>
   {
     showNav && (
       <>

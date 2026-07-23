@@ -3,6 +3,8 @@ import BaseLayout from '@/layouts/BaseLayout.astro';
 import PageTitle from '@/layouts/PageTitle.astro';
 import Container from '@/components/ui/Container.astro';
 import Testimonials from '@/components/podcasting/Testimonials.astro';
+import GetInTouchFooter from '@/components/podcasting/GetInTouchFooter.astro';
+import Notes from '@/components/podcasting/Notes.astro';
 ---
 
 <BaseLayout title="Podcasting">
@@ -28,16 +30,12 @@ import Testimonials from '@/components/podcasting/Testimonials.astro';
       >
     </section>
 
+    <Notes />
+
     <Testimonials />
 
     <section class="text-sm mt-12 mb-4">
-      <p class="text-center">
-        Intersted in working together? <button
-          data-tally-open="MeQJop"
-          class="font-semibold underline underline-offset-2 text-green-700 cursor-pointer"
-          >Get in touch</button
-        >
-      </p>
+      <GetInTouchFooter />
     </section>
   </Container>
 </BaseLayout>

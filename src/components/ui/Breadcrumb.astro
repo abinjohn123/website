@@ -1,0 +1,44 @@
+---
+type BreadcrumbItem = {
+  label: string;
+  path?: string;
+};
+
+type Breadcrumb = BreadcrumbItem[];
+
+type Props = {
+  breadcrumb: Breadcrumb;
+};
+
+const { breadcrumb } = Astro.props;
+---
+
+<ol class="flex gap-1 items-center">
+  {
+    breadcrumb.map((item, idx) => (
+      <>
+        <li>
+          {!item.path ? (
+            <span>{item.label}</span>
+          ) : item.label === 'Home' ? (
+            <a class="no-underline flex" href="/">
+              <i class="ph-thin ph-house text-xl" />
+            </a>
+          ) : (
+            <a
+              href={item.path}
+              class="text-base no-underline hover:underline decoration-solid"
+            >
+              {item.label}
+            </a>
+          )}
+        </li>
+        {idx !== breadcrumb.length - 1 && (
+          <li aria-hidden="true" class="text-muted">
+            /
+          </li>
+        )}
+      </>
+    ))
+  }
+</ol>
