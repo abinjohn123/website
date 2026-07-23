@@ -1,0 +1,85 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageTitle from '@/layouts/PageTitle.astro';
+import Container from '@/components/ui/Container.astro';
+import Breadcrumb from '@/components/ui/Breadcrumb.astro';
+import TestimonialCard from '@/components/podcasting/TestimonialCard.astro';
+import testimonials from '@/data/testimonials.json';
+import Tags from '@/components/ui/Tags.astro';
+import SeparatorLine from '@/components/ui/SeparatorLine.astro';
+import GetInTouchFooter from '@/components/podcasting/GetInTouchFooter.astro';
+
+const breadcrumb = [
+  {
+    label: 'Home',
+    path: '/',
+  },
+  {
+    label: 'Podcasting',
+    path: '/podcasting',
+  },
+];
+
+const testimonial = testimonials.find(
+  (t) => t.id === 'justin-grammens-applied-ai',
+);
+
+const tags = ['podcast edit', 'audio mix'];
+---
+
+<BaseLayout title="Podcasting - Applied AI">
+  <script slot="head" async src="https://tally.so/widgets/embed.js"></script>
+  <Container class="space-y-6">
+    <header>
+      <Breadcrumb breadcrumb={breadcrumb} />
+      <PageTitle showNav={false} title="Applied AI" />
+    </header>
+
+    <section class="flex flex-col gap-6 text-sm">
+      <p>
+        Conversations on Applied AI is a podcast where <a
+          href="https://justingrammens.com/"
+          target="_blank">Justin Grammens</a
+        > talks with experts in the field of Artificial Intelligence and Deep Learning.
+        I help make the audio version of the podcast ready for publishing while keeping
+        technical interviews feel clean, consistent and easy to follow.
+      </p>
+
+      <iframe
+        allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write"
+        frameborder="0"
+        height="450"
+        style="width:100%;max-width:660px;overflow:hidden;border-radius:10px;"
+        sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
+        src="https://embed.podcasts.apple.com/us/podcast/conversations-on-applied-ai/id1515976660"
+      ></iframe>
+
+      <p>
+        My work is centered around the post-production layer: removing the
+        fluff, tightening the pace, and preparing the final mix for publishing.
+        I chip in only where appropriate while preserving the natural rhythm
+        between Justin and his guest.
+      </p>
+      <p>
+        The goal is not to make the conversation feel overproduced, but to make
+        it easier to follow. I also help in navigating the occassional tech
+        issues (guest drop-offs, missing segments, audio drift) that are a given
+        with remote recordings.
+      </p>
+    </section>
+
+    <Tags tags={tags} />
+
+    <SeparatorLine class="my-10" />
+
+    {
+      !!testimonial && (
+        <section>
+          <TestimonialCard {...testimonial} idx={2} />
+        </section>
+      )
+    }
+
+    <GetInTouchFooter />
+  </Container>
+</BaseLayout>

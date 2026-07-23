@@ -9,11 +9,11 @@ const rightColumnTestimonials = testimonials.filter((_, i) => i % 2 === 1);
 <section class="flex flex-col gap-4">
   <h3 class="font-serif text-xl text-muted">testimonials.</h3>
 
-  <div class="flex flex-col sm:flex-row space-y-6 sm:space-x-6">
-    <div id="masonry-left" class="flex flex-col gap-6">
+  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+    <div id="masonry-left" class="flex flex-col gap-4">
       {leftColumnTestimonials.map((t, i) => <TestimonialCard {...t} idx={i} />)}
     </div>
-    <div id="masonry-right" class="flex sm:flex-col gap-6 flex-col-reverse">
+    <div id="masonry-right" class="flex sm:flex-col gap-4 flex-col-reverse">
       {
         rightColumnTestimonials.map((t, i) => (
           <TestimonialCard {...t} idx={rightColumnTestimonials.length - i} />

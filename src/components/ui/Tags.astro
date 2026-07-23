@@ -1,0 +1,17 @@
+---
+type Props = {
+  tags: string[];
+};
+
+const { tags, class: className } = Astro.props;
+---
+
+<div class:list={['flex gap-1.5', className]}>
+  {
+    tags.map((tag) => (
+      <span class="px-2 py-1 text-xs text-muted font-medium border border-muted rounded-md font-mono">
+        {tag}
+      </span>
+    ))
+  }
+</div>
