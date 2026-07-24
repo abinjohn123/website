@@ -7,6 +7,10 @@ const {
   image,
   enableTally = false,
 } = Astro.props;
+
+const siteTitle = 'Abin John';
+const pageTitle =
+  Astro.url.pathname === '/' ? siteTitle : `${title} | ${siteTitle}`;
 ---
 
 <html lang="en">
@@ -20,7 +24,7 @@ const {
     />
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
-    <meta property="og:title" content={title} />
+    <meta property="og:title" content={pageTitle} />
     <meta property="og:type" content="website" />
     {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
     {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
@@ -31,12 +35,12 @@ const {
       name="twitter:card"
       content={image ? 'summary_large_image' : 'summary'}
     />
-    <meta name="twitter:title" content={title} />
+    <meta name="twitter:title" content={pageTitle} />
     {description && <meta name="twitter:description" content={description} />}
     {image && <meta name="twitter:image" content={image} />}
     {enableTally && <script async src="https://tally.so/widgets/embed.js" />}
     <slot name="head" />
-    <title>{title}</title>
+    <title>{pageTitle}</title>
   </head>
   <body>
     <slot />
