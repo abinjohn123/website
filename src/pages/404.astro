@@ -1,0 +1,23 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Container from '@/components/ui/Container.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
+---
+
+<BaseLayout
+  title="Page not found"
+  description="The page you were looking for does not exist."
+>
+  <Container class="flex flex-col gap-4 text-sm">
+    <PageTitle title="404" />
+
+    <p>
+      You're on the wrong side of the tracks! This page does not exist or has
+      been moved somewhere else.
+    </p>
+
+    <p>
+      <a href="/">Go home</a>
+    </p>
+  </Container>
+</BaseLayout>
