@@ -1,6 +1,12 @@
 ---
 import '@/styles/global.css';
-const { title, description, canonicalUrl, image } = Astro.props;
+const {
+  title,
+  description,
+  canonicalUrl,
+  image,
+  enableTally = false,
+} = Astro.props;
 ---
 
 <html lang="en">
@@ -28,6 +34,7 @@ const { title, description, canonicalUrl, image } = Astro.props;
     <meta name="twitter:title" content={title} />
     {description && <meta name="twitter:description" content={description} />}
     {image && <meta name="twitter:image" content={image} />}
+    {enableTally && <script async src="https://tally.so/widgets/embed.js" />}
     <slot name="head" />
     <title>{title}</title>
   </head>

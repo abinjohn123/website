@@ -1,95 +1,55 @@
 ---
-import BaseLayout from '@/layouts/BaseLayout.astro';
-import PageTitle from '@/layouts/PageTitle.astro';
-import Container from '@/components/ui/Container.astro';
-import Breadcrumb from '@/components/ui/Breadcrumb.astro';
-import TestimonialCard from '@/components/podcasting/TestimonialCard.astro';
-import testimonials from '@/data/testimonials.json';
-import Tags from '@/components/ui/Tags.astro';
-import SeparatorLine from '@/components/ui/SeparatorLine.astro';
-import GetInTouchFooter from '@/components/podcasting/GetInTouchFooter.astro';
+import PodcastCaseStudyLayout from '@/layouts/PodcastCaseStudyLayout.astro';
+import { getPodcastingWork } from '@/data/podcasting-work';
 
-const breadcrumb = [
-  {
-    label: 'Home',
-    path: '/',
-  },
-  {
-    label: 'Podcasting',
-    path: '/podcasting',
-  },
-];
+const work = getPodcastingWork('create-brand-nv');
 
-const testimonial = testimonials.find((t) => t.id === 'nicole-valentin-cbnv');
-
-const tags = ['podcast promo', 'episode trailers'];
+if (!work) {
+  throw new Error('Podcasting work not found: create-brand-nv');
+}
 ---
 
-<BaseLayout title="Podcasting - Create Brand NV">
-  <script slot="head" async src="https://tally.so/widgets/embed.js"></script>
-  <Container class="space-y-6">
-    <header>
-      <Breadcrumb breadcrumb={breadcrumb} />
-      <PageTitle showNav={false} title="Create Brand NV" />
-    </header>
+<PodcastCaseStudyLayout work={work}>
+  <p>
+    Create Brand NV by <a href="https://createbrandnv.com/" target="_blank"
+      >Nicole Valentin</a
+    > is all about business insights and smart marketing strategies. I helped produce
+    episode trailers that turned raw podcast conversations into focused, social-ready
+    videos.
+  </p>
 
-    <section class="flex flex-col gap-6 text-sm">
-      <p>
-        Create Brand NV by <a href="https://createbrandnv.com/" target="_blank"
-          >Nicole Valentin</a
-        > is all about business insights and smart marketing strategies. I helped
-        produce episode trailers that turned raw podcast conversations into focused,
-        social-ready videos.
-      </p>
+  <div class="flex flex-col items-center gap-4">
+    <iframe
+      height="650"
+      class="w-full max-w-90"
+      src="https://www.youtube.com/embed/LOR-Z0htGAo"
+      title="CBNV Pilar Ortiz Promo"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
 
-      <div class="flex flex-col items-center gap-4">
-        <iframe
-          height="650"
-          class="w-full max-w-90"
-          src="https://www.youtube.com/embed/LOR-Z0htGAo"
-          title="CBNV Pilar Ortiz Promo"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen></iframe>
+    <iframe
+      height="650"
+      class="w-full max-w-90"
+      src="https://www.youtube.com/embed/dzub2OFfI94"
+      title="CBNV Pilar Ortiz Promo"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen></iframe>
+  </div>
 
-        <iframe
-          height="650"
-          class="w-full max-w-90"
-          src="https://www.youtube.com/embed/dzub2OFfI94"
-          title="CBNV Pilar Ortiz Promo"
-          frameborder="0"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen></iframe>
-      </div>
+  <p>
+    Each trailer needed to feel like a complete, social-ready promo, whether the
+    source material included a full video recording, limited footage, or only
+    the episode audio. I supported that direction by drafting the story from the
+    strongest segments of the conversation and gathering supporting material
+    where the edit needed more context.
+  </p>
 
-      <p>
-        Each trailer needed to feel like a complete, social-ready promo, whether
-        the source material included a full video recording, limited footage, or
-        only the episode audio. I supported that direction by drafting the story
-        from the strongest segments of the conversation and gathering supporting
-        material where the edit needed more context.
-      </p>
-
-      <p>
-        The trailers gave Nicole a dependable way to promote each episode: clear
-        enough to understand quickly and engaging enough for social media.
-      </p>
-    </section>
-
-    <Tags tags={tags} />
-
-    <SeparatorLine class="my-10" />
-
-    {
-      !!testimonial && (
-        <section>
-          <TestimonialCard {...testimonial} idx={0} />
-        </section>
-      )
-    }
-
-    <GetInTouchFooter />
-  </Container>
-</BaseLayout>
+  <p>
+    The trailers gave Nicole a dependable way to promote each episode: clear
+    enough to understand quickly and engaging enough for social media.
+  </p>
+</PodcastCaseStudyLayout>

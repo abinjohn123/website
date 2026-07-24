@@ -1,5 +1,5 @@
 ---
-import Company from './Company.astro';
+import ProjectItem from '../ProjectItem.astro';
 import hophead from './hophead_32x32.png';
 ---
 
@@ -7,7 +7,7 @@ import hophead from './hophead_32x32.png';
   <h3 class="font-serif text-xl text-muted">work.</h3>
 
   <ul class="space-y-6">
-    <Company
+    <ProjectItem
       title="Last9"
       url="https://last9.io"
       imageSrc={'https://last9.io/white-favicon.png'}
@@ -15,9 +15,9 @@ import hophead from './hophead_32x32.png';
       Got first-hand experience building UI for scale and handling huge
       client-side data sets. Built v0 of the Logs & Traces interfaces, then
       iterated them into production-grade observability workflows.
-    </Company>
+    </ProjectItem>
 
-    <Company
+    <ProjectItem
       title="Dukaan"
       url="https://mydukaan.io"
       imageSrc={'https://www.google.com/s2/favicons?domain=mydukaan.io&sz=24'}
@@ -25,15 +25,15 @@ import hophead from './hophead_32x32.png';
       Intern → Full timer → Part of the controversial layoffs :) Worked on the
       seller-side dashboard with focus on payment integrations and enterprise
       plugins.
-    </Company>
+    </ProjectItem>
 
-    <Company title="Hophead" imageSrc={hophead}>
+    <ProjectItem title="Hophead" imageSrc={hophead}>
       A podcasting agency that I started with a couple of my friends. We
       eventually shut it down after a few years when we realised we were
       effectively still freelancing under a brand name.
-    </Company>
+    </ProjectItem>
 
-    <Company
+    <ProjectItem
       title="PwC"
       url="https://pwc.com"
       imageSrc={'https://www.google.com/s2/favicons?domain=pwc.com&sz=24'}
@@ -41,6 +41,6 @@ import hophead from './hophead_32x32.png';
       Brief stint in the Identity and Access Management space. Quickly realized
       it’s not a good fit for me and left to go all in on my podcasting
       business.
-    </Company>
+    </ProjectItem>
   </ul>
 </section>
