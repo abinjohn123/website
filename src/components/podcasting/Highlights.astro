@@ -9,7 +9,7 @@ import { podcastingWork } from '@/data/podcasting-work';
     {
       podcastingWork.map((highlight) => (
         <a
-          href={`${Astro.url.pathname}/${highlight.slug}`}
+          href={`/podcasting/${highlight.slug}`}
           class="group flex flex-col overflow-hidden rounded-md text-primary no-underline"
         >
           <img
