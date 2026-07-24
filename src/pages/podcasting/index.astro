@@ -1,14 +1,13 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
-import PageTitle from '@/layouts/PageTitle.astro';
+import PageTitle from '@/components/ui/PageTitle.astro';
 import Container from '@/components/ui/Container.astro';
 import Testimonials from '@/components/podcasting/Testimonials.astro';
 import GetInTouchFooter from '@/components/podcasting/GetInTouchFooter.astro';
 import Highlights from '@/components/podcasting/Highlights.astro';
 ---
 
-<BaseLayout title="Podcasting">
-  <script slot="head" async src="https://tally.so/widgets/embed.js"></script>
+<BaseLayout title="Podcasting" enableTally>
   <Container class="space-y-8">
     <section class="flex flex-col gap-4 text-sm">
       <PageTitle title="podcasting." />
