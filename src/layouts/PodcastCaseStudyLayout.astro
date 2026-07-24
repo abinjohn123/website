@@ -30,7 +30,12 @@ const breadcrumb = [
 const testimonial = testimonials.find((t) => t.id === work.testimonialId);
 ---
 
-<BaseLayout title={`Podcasting - ${work.title}`} enableTally>
+<BaseLayout
+  title={`Podcasting - ${work.title}`}
+  description={work.description}
+  image={new URL(work.imageSrc, Astro.site).toString()}
+  enableTally
+>
   <Container class="space-y-6">
     <header>
       <Breadcrumb breadcrumb={breadcrumb} />

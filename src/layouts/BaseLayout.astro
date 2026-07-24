@@ -11,6 +11,9 @@ const {
 const siteTitle = 'Abin John';
 const pageTitle =
   Astro.url.pathname === '/' ? siteTitle : `${title} | ${siteTitle}`;
+const canonicalPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const computedCanonicalUrl = new URL(canonicalPath, Astro.site).toString();
+const pageCanonicalUrl = canonicalUrl ?? computedCanonicalUrl;
 ---
 
 <html lang="en">
@@ -26,8 +29,8 @@ const pageTitle =
     <meta name="generator" content={Astro.generator} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:type" content="website" />
-    {canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
-    {canonicalUrl && <meta property="og:url" content={canonicalUrl} />}
+    <link rel="canonical" href={pageCanonicalUrl} />
+    <meta property="og:url" content={pageCanonicalUrl} />
     {description && <meta name="description" content={description} />}
     {description && <meta property="og:description" content={description} />}
     {image && <meta property="og:image" content={image} />}
