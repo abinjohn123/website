@@ -41,7 +41,11 @@ const pageCanonicalUrl = canonicalUrl ?? computedCanonicalUrl;
     <meta name="twitter:title" content={pageTitle} />
     {description && <meta name="twitter:description" content={description} />}
     {image && <meta name="twitter:image" content={image} />}
-    {enableTally && <script async src="https://tally.so/widgets/embed.js" />}
+    {
+      enableTally && (
+        <script is:inline async src="https://tally.so/widgets/embed.js" />
+      )
+    }
     <slot name="head" />
     <title>{pageTitle}</title>
   </head>
